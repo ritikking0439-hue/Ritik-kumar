@@ -1,6 +1,5 @@
 # my todo list
-1.learn something new every day
-2.clear each doubt
+1.learn something new every months
 # sunday special
 explore some creative work
 # something about github
